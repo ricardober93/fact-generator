@@ -22,7 +22,7 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
-    "@wabot-dev/framework": "^1.0.3"
+    "@wabot-dev/framework": "^2.2.0"
   },
   "devDependencies": {
     "@swc/core": "^1.15.8",
